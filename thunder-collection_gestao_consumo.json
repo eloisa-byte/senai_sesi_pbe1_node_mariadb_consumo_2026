@@ -1,0 +1,203 @@
+{
+  "info": {
+    "name": "Gestao de Consumo de Energia",
+    "schema": "https://getpostman.com"
+  },
+  "item": [
+    {
+      "name": "Usuarios",
+      "item": [
+        {
+          "name": "Login",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"jacinto@email.com\",\n  \"senha\": \"senha123\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/login",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["login"]
+            }
+          }
+        },
+        {
+          "name": "Cadastrar Usuario",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nome\": \"Ana Costa\",\n  \"email\": \"ana.costa@email.com\",\n  \"senha\": \"senha123\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/usuarios",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["usuarios"]
+            }
+          }
+        },
+        {
+          "name": "Listar Usuarios",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/usuarios",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["usuarios"]
+            }
+          }
+        },
+        {
+          "name": "Atualizar Usuario",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nome\": \"Jacinto Penna Atualizado\",\n  \"email\": \"jacinto@email.com\",\n  \"senha\": \"senha123\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/usuarios/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["usuarios", "1"]
+            }
+          }
+        },
+        {
+          "name": "Excluir Usuario",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/usuarios/4",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["usuarios", "4"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Consumo",
+      "item": [
+        {
+          "name": "Cadastrar Consumo",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"usuarioId\": 1,\n  \"local\": \"Laboratório de Informática 01\",\n  \"equipamento\": \"Computadores\",\n  \"consumoKwh\": 210.50,\n  \"mesReferencia\": \"2026-10\",\n  \"status\": \"Elevado\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/consumo",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["consumo"]
+            }
+          }
+        },
+        {
+          "name": "Listar Consumo",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/consumo",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["consumo"]
+            }
+          }
+        },
+        {
+          "name": "Atualizar Consumo",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"usuarioId\": 1,\n  \"local\": \"Sala de aula do 1 ano B\",\n  \"equipamento\": \"Ar condicionado\",\n  \"consumoKwh\": 140.00,\n  \"mesReferencia\": \"2026-09\",\n  \"status\": \"Normal\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/consumo/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["consumo", "1"]
+            }
+          }
+        },
+        {
+          "name": "Excluir Consumo",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/consumo/5",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["consumo", "5"]
+            }
+          }
+        },
+        {
+          "name": "Resumo Media Consumo kWh",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/consumo/resumo",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["consumo", "resumo"]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
