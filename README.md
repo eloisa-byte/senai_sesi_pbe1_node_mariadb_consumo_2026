@@ -35,12 +35,12 @@ API REST para monitoramento de consumo de energia elétrica por ambiente e equip
 ![usuario](./docs/login_usuario.jpg)
 ![cadastrar](./docs/cadastrar_usuario.jpg)
 ![atualizar](./docs/atualizar_usuario.jpg)
-![excluir](./docs/excluir_usuario.jpg)
+![excluir](./docs/excluir_usuariojpg.jpg)
 
 ### Consumo (cadastrar, listar, atualizar, excluir, resumo)
 
 ![cadastrar](./docs/cadastrar_consumo.jpg)
 ![listar](./docs/listar_consumo.jpg)
 ![atualizar](./docs/atualizar_consumo.jpg)
-![excluir](./docs/excluir_cnsumo.jpg)
+![excluir](./docs/excluir_consumo.jpg)
 ![resumo](./docs/resumo.jpg)
