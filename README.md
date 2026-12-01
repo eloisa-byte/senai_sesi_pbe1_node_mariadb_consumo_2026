@@ -2,12 +2,12 @@
 
 API REST para monitoramento de consumo de energia elétrica por ambiente e equipamento, controlando usuários, cadastrando medições em kWh, classificando níveis de consumo e calculando médias.
 
-## 🚀 Tecnologias Utilizadas
+## Tecnologias Utilizadas
 * **Node.js** & **Express (v5)**
 * **MariaDB / MySQL** (com driver nativo)
 * **CORS** & ferramentas de teste (Thunder Client / Insomnia / Postman)
 
-## 📊 Diagrama de Classes
+## Diagrama de Classes
 
 ![diagrama](./docs/diagrama.jpg)
 
